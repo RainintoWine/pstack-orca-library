@@ -71,7 +71,15 @@ Harness 简写只保留这三个（模型 ID 按自己本机配置填，`xxx` �
 
 ## 安装与校验
 
-要求 Orca `>=1.4.248`：
+要求 Orca `>=1.4.248`。直接从 GitHub 安装：
+
+```bash
+orca plugin install RainintoWine/pstack-orca-library
+```
+
+或在 **Settings → Plugins** 搜索 `pstack-orca-library` 安装。
+
+本地开发校验与安装：
 
 ```bash
 orca plugin validate .
